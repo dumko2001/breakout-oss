@@ -1,0 +1,29 @@
+[
+  {
+    "repo": "tinyhumansai/openhuman",
+    "keptCompounding": true,
+    "hypeOnly": false,
+    "maintainerActive": true,
+    "mergedPrsRecently": true,
+    "overcrowded": false,
+    "stale": false
+  },
+  {
+    "repo": "rohitg00/agentmemory",
+    "keptCompounding": true,
+    "hypeOnly": false,
+    "maintainerActive": true,
+    "mergedPrsRecently": true,
+    "overcrowded": false,
+    "stale": false
+  },
+  {
+    "repo": "example/noisy-spike",
+    "keptCompounding": false,
+    "hypeOnly": true,
+    "maintainerActive": false,
+    "mergedPrsRecently": false,
+    "overcrowded": false,
+    "stale": true
+  }
+]

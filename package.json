@@ -1,0 +1,17 @@
+{
+  "name": "breakout-oss",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "prefilter": "node src/cli.js prefilter data/current-seed.json",
+    "rank": "node src/cli.js rank data/current-seed.json",
+    "collect": "node src/cli.js collect today",
+    "rank:latest": "node src/cli.js rank-latest today",
+    "first-answer": "node src/cli.js first-answer today",
+    "calibrate": "node src/cli.js calibrate data/example-outcomes.json",
+    "todo": "node src/cli.js todo",
+    "sources": "node src/cli.js sources"
+  }
+}

@@ -1,0 +1,2728 @@
+{
+  "snapshotDate": "2026-05-15",
+  "collectorResults": [
+    {
+      "collector": "github",
+      "status": "ok",
+      "repos": [
+        {
+          "repo": "hex0xdeadbeef/claude-kit",
+          "htmlUrl": "https://github.com/hex0xdeadbeef/claude-kit",
+          "description": null,
+          "stars": 36,
+          "forks": 0,
+          "language": "Shell",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-22T23:25:31Z",
+          "pushedAt": "2026-05-15T08:54:04Z",
+          "updatedAt": "2026-05-15T08:54:05Z",
+          "createdDaysAgo": 81,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "sliamh11/Deus",
+          "htmlUrl": "https://github.com/sliamh11/Deus",
+          "description": "A token-efficient open-source AI assistant that remembers, adapts, and improves — secured, self-hosted, and entirely yours.",
+          "stars": 34,
+          "forks": 1,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-21T07:57:44Z",
+          "pushedAt": "2026-05-15T08:54:08Z",
+          "updatedAt": "2026-05-15T08:54:07Z",
+          "createdDaysAgo": 55,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "FunplayAI/funplay-unity-mcp",
+          "htmlUrl": "https://github.com/FunplayAI/funplay-unity-mcp",
+          "description": "The Most Advanced MCP Server for Unity Editor with execute_code, prompts/resources, input simulation, screenshots, and play mode automation.",
+          "stars": 54,
+          "forks": 5,
+          "language": "C#",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-12T12:22:12Z",
+          "pushedAt": "2026-05-15T08:53:50Z",
+          "updatedAt": "2026-05-15T08:53:53Z",
+          "createdDaysAgo": 64,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "Tibsfox/gsd-skill-creator",
+          "htmlUrl": "https://github.com/Tibsfox/gsd-skill-creator",
+          "description": "Introduces a comprehensive agent-based framework for guided software development (GSD)",
+          "stars": 56,
+          "forks": 8,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-30T13:21:36Z",
+          "pushedAt": "2026-05-15T08:53:25Z",
+          "updatedAt": "2026-05-15T08:53:18Z",
+          "createdDaysAgo": 105,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "ya-luotao/claude-agent-sdk-ruby",
+          "htmlUrl": "https://github.com/ya-luotao/claude-agent-sdk-ruby",
+          "description": "Unofficial Ruby SDK for Claude Agent",
+          "stars": 39,
+          "forks": 5,
+          "language": "Ruby",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-10-14T12:13:11Z",
+          "pushedAt": "2026-05-15T08:53:12Z",
+          "updatedAt": "2026-05-15T08:53:12Z",
+          "createdDaysAgo": 213,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "duongductrong/Snapzy",
+          "htmlUrl": "https://github.com/duongductrong/Snapzy",
+          "description": "An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.",
+          "stars": 1164,
+          "forks": 47,
+          "language": "Swift",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-15T19:29:33Z",
+          "pushedAt": "2026-05-15T08:53:11Z",
+          "updatedAt": "2026-05-15T08:53:16Z",
+          "createdDaysAgo": 120,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "cloudflare/vinext",
+          "htmlUrl": "https://github.com/cloudflare/vinext",
+          "description": "Vite plugin that reimplements the Next.js API surface — deploy anywhere",
+          "stars": 8043,
+          "forks": 327,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-24T05:07:41Z",
+          "pushedAt": "2026-05-15T08:54:22Z",
+          "updatedAt": "2026-05-15T08:53:07Z",
+          "createdDaysAgo": 80,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "weponusa/teachany",
+          "htmlUrl": "https://github.com/weponusa/teachany",
+          "description": "🎓 TeachAny: The Instructional Design OS for AI-Powered Teaching. Turn any K-12 topic into an interactive learning experience.",
+          "stars": 60,
+          "forks": 7,
+          "language": "JavaScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-04-07T10:32:17Z",
+          "pushedAt": "2026-05-15T08:53:19Z",
+          "updatedAt": "2026-05-15T08:53:07Z",
+          "createdDaysAgo": 38,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "laravel/ai",
+          "htmlUrl": "https://github.com/laravel/ai",
+          "description": "The Laravel AI SDK provides a unified, expressive API for interacting with AI providers such as OpenAI, Anthropic, Gemini, and more.",
+          "stars": 922,
+          "forks": 236,
+          "language": "PHP",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-12-17T15:48:54Z",
+          "pushedAt": "2026-05-15T08:52:48Z",
+          "updatedAt": "2026-05-15T08:52:53Z",
+          "createdDaysAgo": 149,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "Orva-Studio/hance",
+          "htmlUrl": "https://github.com/Orva-Studio/hance",
+          "description": "Film-grade your footage from the command line - built for humans and agents.",
+          "stars": 47,
+          "forks": 2,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-22T19:41:53Z",
+          "pushedAt": "2026-05-15T08:54:06Z",
+          "updatedAt": "2026-05-15T08:54:10Z",
+          "createdDaysAgo": 54,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "AQBot-Desktop/AQBot",
+          "htmlUrl": "https://github.com/AQBot-Desktop/AQBot",
+          "description": "☁️ 轻量级高性能跨平台AI对话 + AI网关桌面客户端 | Lightweight, high-performance cross-platform AI dialogue + AI gateway desktop client",
+          "stars": 599,
+          "forks": 61,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-24T13:24:58Z",
+          "pushedAt": "2026-05-15T08:52:46Z",
+          "updatedAt": "2026-05-15T08:52:50Z",
+          "createdDaysAgo": 52,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "mckinsey/agents-at-scale-ark",
+          "htmlUrl": "https://github.com/mckinsey/agents-at-scale-ark",
+          "description": "Provider-agnostic operations for agentic resources. ARK codifies patterns and practices developed across dozens of agentic application projects.",
+          "stars": 384,
+          "forks": 88,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-08-28T15:48:47Z",
+          "pushedAt": "2026-05-15T08:52:45Z",
+          "updatedAt": "2026-05-15T08:52:48Z",
+          "createdDaysAgo": 260,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "agents"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "agents"
+        },
+        {
+          "repo": "hex0xdeadbeef/claude-kit",
+          "htmlUrl": "https://github.com/hex0xdeadbeef/claude-kit",
+          "description": null,
+          "stars": 36,
+          "forks": 0,
+          "language": "Shell",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-22T23:25:31Z",
+          "pushedAt": "2026-05-15T08:54:04Z",
+          "updatedAt": "2026-05-15T08:54:05Z",
+          "createdDaysAgo": 81,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "sliamh11/Deus",
+          "htmlUrl": "https://github.com/sliamh11/Deus",
+          "description": "A token-efficient open-source AI assistant that remembers, adapts, and improves — secured, self-hosted, and entirely yours.",
+          "stars": 34,
+          "forks": 1,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-21T07:57:44Z",
+          "pushedAt": "2026-05-15T08:54:08Z",
+          "updatedAt": "2026-05-15T08:54:07Z",
+          "createdDaysAgo": 55,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "FunplayAI/funplay-unity-mcp",
+          "htmlUrl": "https://github.com/FunplayAI/funplay-unity-mcp",
+          "description": "The Most Advanced MCP Server for Unity Editor with execute_code, prompts/resources, input simulation, screenshots, and play mode automation.",
+          "stars": 54,
+          "forks": 5,
+          "language": "C#",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-12T12:22:12Z",
+          "pushedAt": "2026-05-15T08:53:50Z",
+          "updatedAt": "2026-05-15T08:53:53Z",
+          "createdDaysAgo": 64,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "Tibsfox/gsd-skill-creator",
+          "htmlUrl": "https://github.com/Tibsfox/gsd-skill-creator",
+          "description": "Introduces a comprehensive agent-based framework for guided software development (GSD)",
+          "stars": 56,
+          "forks": 8,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-30T13:21:36Z",
+          "pushedAt": "2026-05-15T08:53:25Z",
+          "updatedAt": "2026-05-15T08:53:18Z",
+          "createdDaysAgo": 105,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "ya-luotao/claude-agent-sdk-ruby",
+          "htmlUrl": "https://github.com/ya-luotao/claude-agent-sdk-ruby",
+          "description": "Unofficial Ruby SDK for Claude Agent",
+          "stars": 39,
+          "forks": 5,
+          "language": "Ruby",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-10-14T12:13:11Z",
+          "pushedAt": "2026-05-15T08:53:12Z",
+          "updatedAt": "2026-05-15T08:53:12Z",
+          "createdDaysAgo": 213,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "AQBot-Desktop/AQBot",
+          "htmlUrl": "https://github.com/AQBot-Desktop/AQBot",
+          "description": "☁️ 轻量级高性能跨平台AI对话 + AI网关桌面客户端 | Lightweight, high-performance cross-platform AI dialogue + AI gateway desktop client",
+          "stars": 599,
+          "forks": 61,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-24T13:24:58Z",
+          "pushedAt": "2026-05-15T08:52:46Z",
+          "updatedAt": "2026-05-15T08:52:50Z",
+          "createdDaysAgo": 52,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "mckinsey/agents-at-scale-ark",
+          "htmlUrl": "https://github.com/mckinsey/agents-at-scale-ark",
+          "description": "Provider-agnostic operations for agentic resources. ARK codifies patterns and practices developed across dozens of agentic application projects.",
+          "stars": 384,
+          "forks": 88,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-08-28T15:48:47Z",
+          "pushedAt": "2026-05-15T08:52:45Z",
+          "updatedAt": "2026-05-15T08:52:48Z",
+          "createdDaysAgo": 260,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "didilili/ai-agents-from-zero",
+          "htmlUrl": "https://github.com/didilili/ai-agents-from-zero",
+          "description": " 🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化 ",
+          "stars": 1020,
+          "forks": 143,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-29T02:49:11Z",
+          "pushedAt": "2026-05-15T08:52:45Z",
+          "updatedAt": "2026-05-15T08:52:49Z",
+          "createdDaysAgo": 106,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "FootprintAI/Containarium",
+          "htmlUrl": "https://github.com/FootprintAI/Containarium",
+          "description": "The open-source, self-hostable, agent-native sandbox. Bring your own agent (Cursor, Claude Code, OpenCode); we run the box.",
+          "stars": 189,
+          "forks": 10,
+          "language": "Go",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-12-28T23:58:47Z",
+          "pushedAt": "2026-05-15T08:53:19Z",
+          "updatedAt": "2026-05-15T08:52:44Z",
+          "createdDaysAgo": 137,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "escapeboy/agent-fleet-o",
+          "htmlUrl": "https://github.com/escapeboy/agent-fleet-o",
+          "description": "Open-source AI agent orchestration platform — self-hosted mission control for autonomous multi-agent systems. Visual DAG workflows, 450+ MCP tools, human-in-the-loop approvals. Works with Claude, GPT-4o, Gemini, Ollama, Codex.",
+          "stars": 28,
+          "forks": 3,
+          "language": "PHP",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-08T19:27:13Z",
+          "pushedAt": "2026-05-15T08:51:38Z",
+          "updatedAt": "2026-05-15T08:51:42Z",
+          "createdDaysAgo": 96,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "Manavarya09/design-extract",
+          "htmlUrl": "https://github.com/Manavarya09/design-extract",
+          "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
+          "stars": 2611,
+          "forks": 239,
+          "language": "JavaScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-04-15T10:11:22Z",
+          "pushedAt": "2026-05-15T08:51:21Z",
+          "updatedAt": "2026-05-15T08:51:23Z",
+          "createdDaysAgo": 30,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "optuna/optuna-mcp",
+          "htmlUrl": "https://github.com/optuna/optuna-mcp",
+          "description": "The Optuna MCP Server is a Model Context Protocol (MCP) server to interact with Optuna APIs.",
+          "stars": 76,
+          "forks": 23,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-06-10T07:03:55Z",
+          "pushedAt": "2026-05-15T08:51:12Z",
+          "updatedAt": "2026-05-15T08:51:16Z",
+          "createdDaysAgo": 339,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "mcp"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "mcp"
+        },
+        {
+          "repo": "hex0xdeadbeef/claude-kit",
+          "htmlUrl": "https://github.com/hex0xdeadbeef/claude-kit",
+          "description": null,
+          "stars": 36,
+          "forks": 0,
+          "language": "Shell",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-22T23:25:31Z",
+          "pushedAt": "2026-05-15T08:54:04Z",
+          "updatedAt": "2026-05-15T08:54:05Z",
+          "createdDaysAgo": 81,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "sliamh11/Deus",
+          "htmlUrl": "https://github.com/sliamh11/Deus",
+          "description": "A token-efficient open-source AI assistant that remembers, adapts, and improves — secured, self-hosted, and entirely yours.",
+          "stars": 34,
+          "forks": 1,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-21T07:57:44Z",
+          "pushedAt": "2026-05-15T08:54:08Z",
+          "updatedAt": "2026-05-15T08:54:07Z",
+          "createdDaysAgo": 55,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "FunplayAI/funplay-unity-mcp",
+          "htmlUrl": "https://github.com/FunplayAI/funplay-unity-mcp",
+          "description": "The Most Advanced MCP Server for Unity Editor with execute_code, prompts/resources, input simulation, screenshots, and play mode automation.",
+          "stars": 54,
+          "forks": 5,
+          "language": "C#",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-12T12:22:12Z",
+          "pushedAt": "2026-05-15T08:53:50Z",
+          "updatedAt": "2026-05-15T08:53:53Z",
+          "createdDaysAgo": 64,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "DRYTRIX/TimeTracker",
+          "htmlUrl": "https://github.com/DRYTRIX/TimeTracker",
+          "description": "💙 Support the Project  TimeTracker is open-source and free to self-host.  If it saves you time or money:  ☕ Support development  ⭐ Star the repo",
+          "stars": 588,
+          "forks": 60,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-08-15T16:12:03Z",
+          "pushedAt": "2026-05-15T08:53:16Z",
+          "updatedAt": "2026-05-15T08:53:22Z",
+          "createdDaysAgo": 273,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "ya-luotao/claude-agent-sdk-ruby",
+          "htmlUrl": "https://github.com/ya-luotao/claude-agent-sdk-ruby",
+          "description": "Unofficial Ruby SDK for Claude Agent",
+          "stars": 39,
+          "forks": 5,
+          "language": "Ruby",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-10-14T12:13:11Z",
+          "pushedAt": "2026-05-15T08:53:12Z",
+          "updatedAt": "2026-05-15T08:53:12Z",
+          "createdDaysAgo": 213,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "myuan19/voiceInput",
+          "htmlUrl": "https://github.com/myuan19/voiceInput",
+          "description": "Windows AI 语音输入🎙 — 按快捷键说话即输入，支持润色。摆脱打字限制，实现无拘束、高效率的表达。",
+          "stars": 32,
+          "forks": 4,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-27T02:34:17Z",
+          "pushedAt": "2026-05-15T08:53:12Z",
+          "updatedAt": "2026-05-15T08:53:12Z",
+          "createdDaysAgo": 49,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "didilili/ai-agents-from-zero",
+          "htmlUrl": "https://github.com/didilili/ai-agents-from-zero",
+          "description": " 🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化 ",
+          "stars": 1020,
+          "forks": 143,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-29T02:49:11Z",
+          "pushedAt": "2026-05-15T08:52:45Z",
+          "updatedAt": "2026-05-15T08:52:49Z",
+          "createdDaysAgo": 106,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "r9s-ai/open-next-router",
+          "htmlUrl": "https://github.com/r9s-ai/open-next-router",
+          "description": "A lightweight, DSL-driven LLM gateway for routing, patching provider quirks, and normalizing APIs across channels",
+          "stars": 21,
+          "forks": 1,
+          "language": "Go",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-26T02:40:37Z",
+          "pushedAt": "2026-05-15T08:53:15Z",
+          "updatedAt": "2026-05-15T08:52:44Z",
+          "createdDaysAgo": 109,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "onestardao/WFGY",
+          "htmlUrl": "https://github.com/onestardao/WFGY",
+          "description": "WFGY is heading toward WFGY 5.0 Polaris Protocol, a major open-source release for AI reasoning, RAG, agents, and real-world workflows. Includes Problem Map, Global Debug Card, WFGY 4.0, and the CFV Easter Egg.",
+          "stars": 1748,
+          "forks": 161,
+          "language": "Jupyter Notebook",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-06-04T13:45:14Z",
+          "pushedAt": "2026-05-15T08:52:15Z",
+          "updatedAt": "2026-05-15T08:52:19Z",
+          "createdDaysAgo": 345,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "alistaitsacle/free-llm-api-keys",
+          "htmlUrl": "https://github.com/alistaitsacle/free-llm-api-keys",
+          "description": "Free LLM API keys for GPT-5.4, Claude, DeepSeek, Gemini, Grok — copy, paste, use. Updated 3-5x daily. No credit card needed.",
+          "stars": 289,
+          "forks": 22,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-23T03:28:17Z",
+          "pushedAt": "2026-05-15T08:52:07Z",
+          "updatedAt": "2026-05-15T08:52:11Z",
+          "createdDaysAgo": 53,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "randomwalkhan/Short-Term-Reversal-Strategy",
+          "htmlUrl": "https://github.com/randomwalkhan/Short-Term-Reversal-Strategy",
+          "description": "Python-based quant trading research project for short-term reversal option setups, universe selection, staged-entry backtesting, and live paper trading.",
+          "stars": 351,
+          "forks": 39,
+          "language": "Jupyter Notebook",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-07-23T15:38:43Z",
+          "pushedAt": "2026-05-15T08:51:49Z",
+          "updatedAt": "2026-05-15T08:51:52Z",
+          "createdDaysAgo": 296,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "escapeboy/agent-fleet-o",
+          "htmlUrl": "https://github.com/escapeboy/agent-fleet-o",
+          "description": "Open-source AI agent orchestration platform — self-hosted mission control for autonomous multi-agent systems. Visual DAG workflows, 450+ MCP tools, human-in-the-loop approvals. Works with Claude, GPT-4o, Gemini, Ollama, Codex.",
+          "stars": 28,
+          "forks": 3,
+          "language": "PHP",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-08T19:27:13Z",
+          "pushedAt": "2026-05-15T08:51:38Z",
+          "updatedAt": "2026-05-15T08:51:42Z",
+          "createdDaysAgo": 96,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "llm"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "llm"
+        },
+        {
+          "repo": "escapeboy/agent-fleet-o",
+          "htmlUrl": "https://github.com/escapeboy/agent-fleet-o",
+          "description": "Open-source AI agent orchestration platform — self-hosted mission control for autonomous multi-agent systems. Visual DAG workflows, 450+ MCP tools, human-in-the-loop approvals. Works with Claude, GPT-4o, Gemini, Ollama, Codex.",
+          "stars": 28,
+          "forks": 3,
+          "language": "PHP",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-08T19:27:13Z",
+          "pushedAt": "2026-05-15T08:51:38Z",
+          "updatedAt": "2026-05-15T08:51:42Z",
+          "createdDaysAgo": 96,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "BintzGavin/helios",
+          "htmlUrl": "https://github.com/BintzGavin/helios",
+          "description": "Programmatic video creation with web technologies you already know. CSS animations just work.",
+          "stars": 73,
+          "forks": 6,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-08-12T19:55:45Z",
+          "pushedAt": "2026-05-15T08:50:28Z",
+          "updatedAt": "2026-05-15T08:50:33Z",
+          "createdDaysAgo": 276,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "rexlunae/RustyClaw",
+          "htmlUrl": "https://github.com/rexlunae/RustyClaw",
+          "description": "A super-lightweight super-capable agentic tool with improved security versus OpenClaw.",
+          "stars": 48,
+          "forks": 12,
+          "language": "Rust",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-11T04:48:53Z",
+          "pushedAt": "2026-05-15T08:49:44Z",
+          "updatedAt": "2026-05-15T08:49:48Z",
+          "createdDaysAgo": 93,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "shaftoe/awesome-pi-coding-agent",
+          "htmlUrl": "https://github.com/shaftoe/awesome-pi-coding-agent",
+          "description": "A curated, auto-discovered directory of resources for the Pi Coding Agent ecosystem. Updated daily.",
+          "stars": 25,
+          "forks": 0,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-04-21T14:07:40Z",
+          "pushedAt": "2026-05-15T08:48:57Z",
+          "updatedAt": "2026-05-15T08:48:59Z",
+          "createdDaysAgo": 24,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "winters27/StreamNook",
+          "htmlUrl": "https://github.com/winters27/StreamNook",
+          "description": "StreamNook is a native Twitch desktop application for Windows. Watch streams without lag (or ads), farm drops automatically, and save RAM.",
+          "stars": 23,
+          "forks": 5,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2025-11-19T02:19:44Z",
+          "pushedAt": "2026-05-15T08:46:07Z",
+          "updatedAt": "2026-05-15T08:46:11Z",
+          "createdDaysAgo": 177,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "vedantb2/eva",
+          "htmlUrl": "https://github.com/vedantb2/eva",
+          "description": "Orchestrate sandboxed agents that run in the cloud while you work. Fully open source",
+          "stars": 64,
+          "forks": 3,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-11T16:36:17Z",
+          "pushedAt": "2026-05-15T08:45:26Z",
+          "updatedAt": "2026-05-15T08:45:30Z",
+          "createdDaysAgo": 124,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "Picrew/awesome-agent-harness",
+          "htmlUrl": "https://github.com/Picrew/awesome-agent-harness",
+          "description": "An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.",
+          "stars": 347,
+          "forks": 24,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-30T03:14:38Z",
+          "pushedAt": "2026-05-15T08:45:14Z",
+          "updatedAt": "2026-05-15T08:46:21Z",
+          "createdDaysAgo": 46,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "benjaminasterA/antigravity-awesome-skills",
+          "htmlUrl": "https://github.com/benjaminasterA/antigravity-awesome-skills",
+          "description": "antigravity-awesome-skills",
+          "stars": 47,
+          "forks": 4,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-22T15:13:41Z",
+          "pushedAt": "2026-05-15T08:43:53Z",
+          "updatedAt": "2026-05-15T08:43:56Z",
+          "createdDaysAgo": 82,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "mvanhorn/printing-press-library",
+          "htmlUrl": "https://github.com/mvanhorn/printing-press-library",
+          "description": "Official library of CLIs generated by the CLI Printing Press. Endorsed, tested, and community-contributed.",
+          "stars": 1042,
+          "forks": 204,
+          "language": "Go",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-28T00:11:49Z",
+          "pushedAt": "2026-05-15T08:54:00Z",
+          "updatedAt": "2026-05-15T08:54:31Z",
+          "createdDaysAgo": 48,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "openakita/openakita",
+          "htmlUrl": "https://github.com/openakita/openakita",
+          "description": "An open-source AI assistant framework with skills and agent architecture",
+          "stars": 1747,
+          "forks": 245,
+          "language": "Python",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-01-30T17:36:05Z",
+          "pushedAt": "2026-05-15T08:39:09Z",
+          "updatedAt": "2026-05-15T08:39:14Z",
+          "createdDaysAgo": 105,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "websitebutlers/codefire-app",
+          "htmlUrl": "https://github.com/websitebutlers/codefire-app",
+          "description": "CodeFire gives AI coding tools persistent memory, task tracking, and project intelligence. A desktop companion for the AI-native workflow.",
+          "stars": 210,
+          "forks": 33,
+          "language": "TypeScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-02-22T00:20:05Z",
+          "pushedAt": "2026-05-15T08:37:42Z",
+          "updatedAt": "2026-05-15T08:37:45Z",
+          "createdDaysAgo": 82,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        },
+        {
+          "repo": "apmantza/GreedySearch-pi",
+          "htmlUrl": "https://github.com/apmantza/GreedySearch-pi",
+          "description": "Headless browser-automation to search Perplexity, Bing Copilot, and Google AI -- synthesized answers and ranked sources",
+          "stars": 26,
+          "forks": 1,
+          "language": "JavaScript",
+          "public": true,
+          "isFork": false,
+          "isArchived": false,
+          "isTemplate": false,
+          "createdAt": "2026-03-15T19:14:40Z",
+          "pushedAt": "2026-05-15T08:37:33Z",
+          "updatedAt": "2026-05-15T08:37:31Z",
+          "createdDaysAgo": 61,
+          "pushedDaysAgo": 0,
+          "surfaceCount": 1,
+          "surfaces": [
+            "github-search"
+          ],
+          "githubQueryLabels": [
+            "browser"
+          ],
+          "githubSearchHits": 1,
+          "hnMentions": 0,
+          "hnPoints": 0,
+          "category": "browser"
+        }
+      ],
+      "meta": {
+        "queries": [
+          {
+            "label": "agents",
+            "totalCount": 11088,
+            "returned": 12
+          },
+          {
+            "label": "mcp",
+            "totalCount": 5295,
+            "returned": 12
+          },
+          {
+            "label": "llm",
+            "totalCount": 6639,
+            "returned": 12
+          },
+          {
+            "label": "browser",
+            "totalCount": 596,
+            "returned": 12
+          }
+        ],
+        "auth": "public"
+      }
+    },
+    {
+      "collector": "hn",
+      "status": "ok",
+      "repos": [
+        {
+          "repo": "gyroflow/gyroflow",
+          "htmlUrl": "https://github.com/gyroflow/gyroflow",
+          "public": true,
+          "hnMentions": 1,
+          "hnPoints": 80,
+          "hnComments": 13,
+          "surfaceCount": 1,
+          "surfaces": [
+            "hn-topstories"
+          ]
+        },
+        {
+          "repo": "DepthFirstDisclosures/Nginx-Rift",
+          "htmlUrl": "https://github.com/DepthFirstDisclosures/Nginx-Rift",
+          "public": true,
+          "hnMentions": 1,
+          "hnPoints": 371,
+          "hnComments": 78,
+          "surfaceCount": 1,
+          "surfaces": [
+            "hn-topstories"
+          ]
+        },
+        {
+          "repo": "GlycemicGPT/GlycemicGPT",
+          "htmlUrl": "https://github.com/GlycemicGPT/GlycemicGPT",
+          "public": true,
+          "hnMentions": 1,
+          "hnPoints": 6,
+          "hnComments": 1,
+          "surfaceCount": 1,
+          "surfaces": [
+            "hn-topstories"
+          ]
+        },
+        {
+          "repo": "pike00/coldkey",
+          "htmlUrl": "https://github.com/pike00/coldkey",
+          "public": true,
+          "hnMentions": 1,
+          "hnPoints": 17,
+          "hnComments": 5,
+          "surfaceCount": 1,
+          "surfaces": [
+            "hn-topstories"
+          ]
+        },
+        {
+          "repo": "oven-sh/bun",
+          "htmlUrl": "https://github.com/oven-sh/bun",
+          "public": true,
+          "hnMentions": 1,
+          "hnPoints": 635,
+          "hnComments": 699,
+          "surfaceCount": 1,
+          "surfaces": [
+            "hn-topstories"
+          ]
+        },
+        {
+          "repo": "anthropics/claude-for-legal",
+          "htmlUrl": "https://github.com/anthropics/claude-for-legal",
+          "public": true,
+          "hnMentions": 1,
+          "hnPoints": 86,
+          "hnComments": 78,
+          "surfaceCount": 1,
+          "surfaces": [
+            "hn-topstories"
+          ]
+        },
+        {
+          "repo": "rust-lang/rust-forge",
+          "htmlUrl": "https://github.com/rust-lang/rust-forge",
+          "public": true,
+          "hnMentions": 1,
+          "hnPoints": 77,
+          "hnComments": 37,
+          "surfaceCount": 1,
+          "surfaces": [
+            "hn-topstories"
+          ]
+        }
+      ],
+      "meta": {
+        "scannedStories": 30,
+        "matchedRepos": 7
+      }
+    },
+    {
+      "collector": "reddit",
+      "status": "disabled",
+      "repos": [],
+      "meta": {
+        "reason": "Reddit Data API requires OAuth and descriptive User-Agent."
+      }
+    },
+    {
+      "collector": "producthunt",
+      "status": "disabled",
+      "repos": [],
+      "meta": {
+        "reason": "Product Hunt GraphQL API requires an access token or developer token."
+      }
+    },
+    {
+      "collector": "x",
+      "status": "disabled",
+      "repos": [],
+      "meta": {
+        "reason": "X API requires authenticated developer access. robots.txt blocks generic bots."
+      }
+    }
+  ],
+  "failures": [],
+  "repos": [
+    {
+      "repo": "cloudflare/vinext",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/cloudflare/vinext",
+      "description": "Vite plugin that reimplements the Next.js API surface — deploy anywhere",
+      "stars": 8043,
+      "forks": 327,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-02-24T05:07:41Z",
+      "pushedAt": "2026-05-15T08:54:22Z",
+      "updatedAt": "2026-05-15T08:53:07Z",
+      "createdDaysAgo": 80,
+      "pushedDaysAgo": 0,
+      "category": "agents",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "Manavarya09/design-extract",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "mcp"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/Manavarya09/design-extract",
+      "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
+      "stars": 2611,
+      "forks": 239,
+      "language": "JavaScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-04-15T10:11:22Z",
+      "pushedAt": "2026-05-15T08:51:21Z",
+      "updatedAt": "2026-05-15T08:51:23Z",
+      "createdDaysAgo": 30,
+      "pushedDaysAgo": 0,
+      "category": "mcp",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "onestardao/WFGY",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "llm"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/onestardao/WFGY",
+      "description": "WFGY is heading toward WFGY 5.0 Polaris Protocol, a major open-source release for AI reasoning, RAG, agents, and real-world workflows. Includes Problem Map, Global Debug Card, WFGY 4.0, and the CFV Easter Egg.",
+      "stars": 1748,
+      "forks": 161,
+      "language": "Jupyter Notebook",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-06-04T13:45:14Z",
+      "pushedAt": "2026-05-15T08:52:15Z",
+      "updatedAt": "2026-05-15T08:52:19Z",
+      "createdDaysAgo": 345,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "openakita/openakita",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/openakita/openakita",
+      "description": "An open-source AI assistant framework with skills and agent architecture",
+      "stars": 1747,
+      "forks": 245,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-01-30T17:36:05Z",
+      "pushedAt": "2026-05-15T08:39:09Z",
+      "updatedAt": "2026-05-15T08:39:14Z",
+      "createdDaysAgo": 105,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "duongductrong/Snapzy",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/duongductrong/Snapzy",
+      "description": "An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.",
+      "stars": 1164,
+      "forks": 47,
+      "language": "Swift",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-01-15T19:29:33Z",
+      "pushedAt": "2026-05-15T08:53:11Z",
+      "updatedAt": "2026-05-15T08:53:16Z",
+      "createdDaysAgo": 120,
+      "pushedDaysAgo": 0,
+      "category": "agents",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "mvanhorn/printing-press-library",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/mvanhorn/printing-press-library",
+      "description": "Official library of CLIs generated by the CLI Printing Press. Endorsed, tested, and community-contributed.",
+      "stars": 1042,
+      "forks": 204,
+      "language": "Go",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-28T00:11:49Z",
+      "pushedAt": "2026-05-15T08:54:00Z",
+      "updatedAt": "2026-05-15T08:54:31Z",
+      "createdDaysAgo": 48,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "didilili/ai-agents-from-zero",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "mcp",
+        "llm"
+      ],
+      "githubSearchHits": 2,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/didilili/ai-agents-from-zero",
+      "description": " 🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化 ",
+      "stars": 1020,
+      "forks": 143,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-01-29T02:49:11Z",
+      "pushedAt": "2026-05-15T08:52:45Z",
+      "updatedAt": "2026-05-15T08:52:49Z",
+      "createdDaysAgo": 106,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "laravel/ai",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/laravel/ai",
+      "description": "The Laravel AI SDK provides a unified, expressive API for interacting with AI providers such as OpenAI, Anthropic, Gemini, and more.",
+      "stars": 922,
+      "forks": 236,
+      "language": "PHP",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-12-17T15:48:54Z",
+      "pushedAt": "2026-05-15T08:52:48Z",
+      "updatedAt": "2026-05-15T08:52:53Z",
+      "createdDaysAgo": 149,
+      "pushedDaysAgo": 0,
+      "category": "agents",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "AQBot-Desktop/AQBot",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents",
+        "mcp"
+      ],
+      "githubSearchHits": 2,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/AQBot-Desktop/AQBot",
+      "description": "☁️ 轻量级高性能跨平台AI对话 + AI网关桌面客户端 | Lightweight, high-performance cross-platform AI dialogue + AI gateway desktop client",
+      "stars": 599,
+      "forks": 61,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-24T13:24:58Z",
+      "pushedAt": "2026-05-15T08:52:46Z",
+      "updatedAt": "2026-05-15T08:52:50Z",
+      "createdDaysAgo": 52,
+      "pushedDaysAgo": 0,
+      "category": "mcp",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "DRYTRIX/TimeTracker",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "llm"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/DRYTRIX/TimeTracker",
+      "description": "💙 Support the Project  TimeTracker is open-source and free to self-host.  If it saves you time or money:  ☕ Support development  ⭐ Star the repo",
+      "stars": 588,
+      "forks": 60,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-08-15T16:12:03Z",
+      "pushedAt": "2026-05-15T08:53:16Z",
+      "updatedAt": "2026-05-15T08:53:22Z",
+      "createdDaysAgo": 273,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "mckinsey/agents-at-scale-ark",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents",
+        "mcp"
+      ],
+      "githubSearchHits": 2,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/mckinsey/agents-at-scale-ark",
+      "description": "Provider-agnostic operations for agentic resources. ARK codifies patterns and practices developed across dozens of agentic application projects.",
+      "stars": 384,
+      "forks": 88,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-08-28T15:48:47Z",
+      "pushedAt": "2026-05-15T08:52:45Z",
+      "updatedAt": "2026-05-15T08:52:48Z",
+      "createdDaysAgo": 260,
+      "pushedDaysAgo": 0,
+      "category": "mcp",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "randomwalkhan/Short-Term-Reversal-Strategy",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "llm"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/randomwalkhan/Short-Term-Reversal-Strategy",
+      "description": "Python-based quant trading research project for short-term reversal option setups, universe selection, staged-entry backtesting, and live paper trading.",
+      "stars": 351,
+      "forks": 39,
+      "language": "Jupyter Notebook",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-07-23T15:38:43Z",
+      "pushedAt": "2026-05-15T08:51:49Z",
+      "updatedAt": "2026-05-15T08:51:52Z",
+      "createdDaysAgo": 296,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "Picrew/awesome-agent-harness",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/Picrew/awesome-agent-harness",
+      "description": "An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.",
+      "stars": 347,
+      "forks": 24,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-30T03:14:38Z",
+      "pushedAt": "2026-05-15T08:45:14Z",
+      "updatedAt": "2026-05-15T08:46:21Z",
+      "createdDaysAgo": 46,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "alistaitsacle/free-llm-api-keys",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "llm"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/alistaitsacle/free-llm-api-keys",
+      "description": "Free LLM API keys for GPT-5.4, Claude, DeepSeek, Gemini, Grok — copy, paste, use. Updated 3-5x daily. No credit card needed.",
+      "stars": 289,
+      "forks": 22,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-23T03:28:17Z",
+      "pushedAt": "2026-05-15T08:52:07Z",
+      "updatedAt": "2026-05-15T08:52:11Z",
+      "createdDaysAgo": 53,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "websitebutlers/codefire-app",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/websitebutlers/codefire-app",
+      "description": "CodeFire gives AI coding tools persistent memory, task tracking, and project intelligence. A desktop companion for the AI-native workflow.",
+      "stars": 210,
+      "forks": 33,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-02-22T00:20:05Z",
+      "pushedAt": "2026-05-15T08:37:42Z",
+      "updatedAt": "2026-05-15T08:37:45Z",
+      "createdDaysAgo": 82,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "FootprintAI/Containarium",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "mcp"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/FootprintAI/Containarium",
+      "description": "The open-source, self-hostable, agent-native sandbox. Bring your own agent (Cursor, Claude Code, OpenCode); we run the box.",
+      "stars": 189,
+      "forks": 10,
+      "language": "Go",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-12-28T23:58:47Z",
+      "pushedAt": "2026-05-15T08:53:19Z",
+      "updatedAt": "2026-05-15T08:52:44Z",
+      "createdDaysAgo": 137,
+      "pushedDaysAgo": 0,
+      "category": "mcp",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "optuna/optuna-mcp",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "mcp"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/optuna/optuna-mcp",
+      "description": "The Optuna MCP Server is a Model Context Protocol (MCP) server to interact with Optuna APIs.",
+      "stars": 76,
+      "forks": 23,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-06-10T07:03:55Z",
+      "pushedAt": "2026-05-15T08:51:12Z",
+      "updatedAt": "2026-05-15T08:51:16Z",
+      "createdDaysAgo": 339,
+      "pushedDaysAgo": 0,
+      "category": "mcp",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "BintzGavin/helios",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/BintzGavin/helios",
+      "description": "Programmatic video creation with web technologies you already know. CSS animations just work.",
+      "stars": 73,
+      "forks": 6,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-08-12T19:55:45Z",
+      "pushedAt": "2026-05-15T08:50:28Z",
+      "updatedAt": "2026-05-15T08:50:33Z",
+      "createdDaysAgo": 276,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "vedantb2/eva",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/vedantb2/eva",
+      "description": "Orchestrate sandboxed agents that run in the cloud while you work. Fully open source",
+      "stars": 64,
+      "forks": 3,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-01-11T16:36:17Z",
+      "pushedAt": "2026-05-15T08:45:26Z",
+      "updatedAt": "2026-05-15T08:45:30Z",
+      "createdDaysAgo": 124,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "weponusa/teachany",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/weponusa/teachany",
+      "description": "🎓 TeachAny: The Instructional Design OS for AI-Powered Teaching. Turn any K-12 topic into an interactive learning experience.",
+      "stars": 60,
+      "forks": 7,
+      "language": "JavaScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-04-07T10:32:17Z",
+      "pushedAt": "2026-05-15T08:53:19Z",
+      "updatedAt": "2026-05-15T08:53:07Z",
+      "createdDaysAgo": 38,
+      "pushedDaysAgo": 0,
+      "category": "agents",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "Tibsfox/gsd-skill-creator",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents",
+        "mcp"
+      ],
+      "githubSearchHits": 2,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/Tibsfox/gsd-skill-creator",
+      "description": "Introduces a comprehensive agent-based framework for guided software development (GSD)",
+      "stars": 56,
+      "forks": 8,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-01-30T13:21:36Z",
+      "pushedAt": "2026-05-15T08:53:25Z",
+      "updatedAt": "2026-05-15T08:53:18Z",
+      "createdDaysAgo": 105,
+      "pushedDaysAgo": 0,
+      "category": "mcp",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "FunplayAI/funplay-unity-mcp",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents",
+        "mcp",
+        "llm"
+      ],
+      "githubSearchHits": 3,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/FunplayAI/funplay-unity-mcp",
+      "description": "The Most Advanced MCP Server for Unity Editor with execute_code, prompts/resources, input simulation, screenshots, and play mode automation.",
+      "stars": 54,
+      "forks": 5,
+      "language": "C#",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-12T12:22:12Z",
+      "pushedAt": "2026-05-15T08:53:50Z",
+      "updatedAt": "2026-05-15T08:53:53Z",
+      "createdDaysAgo": 64,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "rexlunae/RustyClaw",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/rexlunae/RustyClaw",
+      "description": "A super-lightweight super-capable agentic tool with improved security versus OpenClaw.",
+      "stars": 48,
+      "forks": 12,
+      "language": "Rust",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-02-11T04:48:53Z",
+      "pushedAt": "2026-05-15T08:49:44Z",
+      "updatedAt": "2026-05-15T08:49:48Z",
+      "createdDaysAgo": 93,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "Orva-Studio/hance",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/Orva-Studio/hance",
+      "description": "Film-grade your footage from the command line - built for humans and agents.",
+      "stars": 47,
+      "forks": 2,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-22T19:41:53Z",
+      "pushedAt": "2026-05-15T08:54:06Z",
+      "updatedAt": "2026-05-15T08:54:10Z",
+      "createdDaysAgo": 54,
+      "pushedDaysAgo": 0,
+      "category": "agents",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "benjaminasterA/antigravity-awesome-skills",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/benjaminasterA/antigravity-awesome-skills",
+      "description": "antigravity-awesome-skills",
+      "stars": 47,
+      "forks": 4,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-02-22T15:13:41Z",
+      "pushedAt": "2026-05-15T08:43:53Z",
+      "updatedAt": "2026-05-15T08:43:56Z",
+      "createdDaysAgo": 82,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "ya-luotao/claude-agent-sdk-ruby",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents",
+        "mcp",
+        "llm"
+      ],
+      "githubSearchHits": 3,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/ya-luotao/claude-agent-sdk-ruby",
+      "description": "Unofficial Ruby SDK for Claude Agent",
+      "stars": 39,
+      "forks": 5,
+      "language": "Ruby",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-10-14T12:13:11Z",
+      "pushedAt": "2026-05-15T08:53:12Z",
+      "updatedAt": "2026-05-15T08:53:12Z",
+      "createdDaysAgo": 213,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "hex0xdeadbeef/claude-kit",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents",
+        "mcp",
+        "llm"
+      ],
+      "githubSearchHits": 3,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/hex0xdeadbeef/claude-kit",
+      "stars": 36,
+      "forks": 0,
+      "language": "Shell",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-02-22T23:25:31Z",
+      "pushedAt": "2026-05-15T08:54:04Z",
+      "updatedAt": "2026-05-15T08:54:05Z",
+      "createdDaysAgo": 81,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "sliamh11/Deus",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "agents",
+        "mcp",
+        "llm"
+      ],
+      "githubSearchHits": 3,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/sliamh11/Deus",
+      "description": "A token-efficient open-source AI assistant that remembers, adapts, and improves — secured, self-hosted, and entirely yours.",
+      "stars": 34,
+      "forks": 1,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-21T07:57:44Z",
+      "pushedAt": "2026-05-15T08:54:08Z",
+      "updatedAt": "2026-05-15T08:54:07Z",
+      "createdDaysAgo": 55,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "myuan19/voiceInput",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "llm"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/myuan19/voiceInput",
+      "description": "Windows AI 语音输入🎙 — 按快捷键说话即输入，支持润色。摆脱打字限制，实现无拘束、高效率的表达。",
+      "stars": 32,
+      "forks": 4,
+      "language": "Python",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-27T02:34:17Z",
+      "pushedAt": "2026-05-15T08:53:12Z",
+      "updatedAt": "2026-05-15T08:53:12Z",
+      "createdDaysAgo": 49,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "escapeboy/agent-fleet-o",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "mcp",
+        "llm",
+        "browser"
+      ],
+      "githubSearchHits": 3,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/escapeboy/agent-fleet-o",
+      "description": "Open-source AI agent orchestration platform — self-hosted mission control for autonomous multi-agent systems. Visual DAG workflows, 450+ MCP tools, human-in-the-loop approvals. Works with Claude, GPT-4o, Gemini, Ollama, Codex.",
+      "stars": 28,
+      "forks": 3,
+      "language": "PHP",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-02-08T19:27:13Z",
+      "pushedAt": "2026-05-15T08:51:38Z",
+      "updatedAt": "2026-05-15T08:51:42Z",
+      "createdDaysAgo": 96,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "apmantza/GreedySearch-pi",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/apmantza/GreedySearch-pi",
+      "description": "Headless browser-automation to search Perplexity, Bing Copilot, and Google AI -- synthesized answers and ranked sources",
+      "stars": 26,
+      "forks": 1,
+      "language": "JavaScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-03-15T19:14:40Z",
+      "pushedAt": "2026-05-15T08:37:33Z",
+      "updatedAt": "2026-05-15T08:37:31Z",
+      "createdDaysAgo": 61,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "shaftoe/awesome-pi-coding-agent",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/shaftoe/awesome-pi-coding-agent",
+      "description": "A curated, auto-discovered directory of resources for the Pi Coding Agent ecosystem. Updated daily.",
+      "stars": 25,
+      "forks": 0,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-04-21T14:07:40Z",
+      "pushedAt": "2026-05-15T08:48:57Z",
+      "updatedAt": "2026-05-15T08:48:59Z",
+      "createdDaysAgo": 24,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "winters27/StreamNook",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "browser"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/winters27/StreamNook",
+      "description": "StreamNook is a native Twitch desktop application for Windows. Watch streams without lag (or ads), farm drops automatically, and save RAM.",
+      "stars": 23,
+      "forks": 5,
+      "language": "TypeScript",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2025-11-19T02:19:44Z",
+      "pushedAt": "2026-05-15T08:46:07Z",
+      "updatedAt": "2026-05-15T08:46:11Z",
+      "createdDaysAgo": 177,
+      "pushedDaysAgo": 0,
+      "category": "browser",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "r9s-ai/open-next-router",
+      "surfaces": [
+        "github-search"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [
+        "llm"
+      ],
+      "githubSearchHits": 1,
+      "hnMentions": 0,
+      "hnPoints": 0,
+      "htmlUrl": "https://github.com/r9s-ai/open-next-router",
+      "description": "A lightweight, DSL-driven LLM gateway for routing, patching provider quirks, and normalizing APIs across channels",
+      "stars": 21,
+      "forks": 1,
+      "language": "Go",
+      "public": true,
+      "isFork": false,
+      "isArchived": false,
+      "isTemplate": false,
+      "createdAt": "2026-01-26T02:40:37Z",
+      "pushedAt": "2026-05-15T08:53:15Z",
+      "updatedAt": "2026-05-15T08:52:44Z",
+      "createdDaysAgo": 109,
+      "pushedDaysAgo": 0,
+      "category": "llm",
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "gyroflow/gyroflow",
+      "surfaces": [
+        "hn-topstories"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [],
+      "githubSearchHits": 0,
+      "hnMentions": 1,
+      "hnPoints": 80,
+      "htmlUrl": "https://github.com/gyroflow/gyroflow",
+      "public": true,
+      "hnComments": 13,
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "DepthFirstDisclosures/Nginx-Rift",
+      "surfaces": [
+        "hn-topstories"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [],
+      "githubSearchHits": 0,
+      "hnMentions": 1,
+      "hnPoints": 371,
+      "htmlUrl": "https://github.com/DepthFirstDisclosures/Nginx-Rift",
+      "public": true,
+      "hnComments": 78,
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "GlycemicGPT/GlycemicGPT",
+      "surfaces": [
+        "hn-topstories"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [],
+      "githubSearchHits": 0,
+      "hnMentions": 1,
+      "hnPoints": 6,
+      "htmlUrl": "https://github.com/GlycemicGPT/GlycemicGPT",
+      "public": true,
+      "hnComments": 1,
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "pike00/coldkey",
+      "surfaces": [
+        "hn-topstories"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [],
+      "githubSearchHits": 0,
+      "hnMentions": 1,
+      "hnPoints": 17,
+      "htmlUrl": "https://github.com/pike00/coldkey",
+      "public": true,
+      "hnComments": 5,
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "oven-sh/bun",
+      "surfaces": [
+        "hn-topstories"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [],
+      "githubSearchHits": 0,
+      "hnMentions": 1,
+      "hnPoints": 635,
+      "htmlUrl": "https://github.com/oven-sh/bun",
+      "public": true,
+      "hnComments": 699,
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "anthropics/claude-for-legal",
+      "surfaces": [
+        "hn-topstories"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [],
+      "githubSearchHits": 0,
+      "hnMentions": 1,
+      "hnPoints": 86,
+      "htmlUrl": "https://github.com/anthropics/claude-for-legal",
+      "public": true,
+      "hnComments": 78,
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    },
+    {
+      "repo": "rust-lang/rust-forge",
+      "surfaces": [
+        "hn-topstories"
+      ],
+      "surfaceCount": 1,
+      "githubQueryLabels": [],
+      "githubSearchHits": 0,
+      "hnMentions": 1,
+      "hnPoints": 77,
+      "htmlUrl": "https://github.com/rust-lang/rust-forge",
+      "public": true,
+      "hnComments": 37,
+      "starDelta1d": 0,
+      "starDelta7d": 0,
+      "starDelta30d": 0,
+      "starAcceleration": 0
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "repo": "tinyhumansai/openhuman",
+    "description": "Your Personal AI super intelligence. Private, Simple and extremely powerful.",
+    "stars": 8000,
+    "pushedDaysAgo": 0,
+    "surfaceCount": 2,
+    "surfaces": ["github-explore", "third-party-trending"],
+    "category": "agent-platform",
+    "public": true
+  },
+  {
+    "repo": "rohitg00/agentmemory",
+    "description": "Persistent memory for AI coding agents based on real-world benchmarks",
+    "stars": 9200,
+    "pushedDaysAgo": 0,
+    "surfaceCount": 2,
+    "surfaces": ["github-explore", "gittrend"],
+    "category": "agent-infra",
+    "public": true
+  },
+  {
+    "repo": "NVIDIA-AI-Blueprints/video-search-and-summarization",
+    "description": "Reference architectures for building GPU-accelerated vision agents and video analytics applications.",
+    "stars": 894,
+    "pushedDaysAgo": 0,
+    "surfaceCount": 1,
+    "surfaces": ["github-explore"],
+    "category": "agent-application",
+    "public": true
+  },
+  {
+    "repo": "CloakHQ/CloakBrowser",
+    "description": "Stealth Chromium that passes every bot detection test.",
+    "stars": 11100,
+    "pushedDaysAgo": 2,
+    "surfaceCount": 2,
+    "surfaces": ["github-explore", "gittrend"],
+    "category": "browser-infra",
+    "public": true
+  },
+  {
+    "repo": "supertone-inc/supertonic",
+    "description": "Lightning-Fast, On-Device, Multilingual TTS via ONNX.",
+    "stars": 5500,
+    "pushedDaysAgo": 9,
+    "surfaceCount": 1,
+    "surfaces": ["github-explore"],
+    "category": "voice",
+    "public": true
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers.",
+    "stars": 82900,
+    "pushedDaysAgo": 2,
+    "surfaceCount": 2,
+    "surfaces": ["github-explore", "gittrend"],
+    "category": "skills",
+    "public": true
+  },
+  {
+    "repo": "github/spec-kit",
+    "description": "Toolkit to help you get started with Spec-Driven Development",
+    "stars": 99700,
+    "pushedDaysAgo": 1,
+    "surfaceCount": 1,
+    "surfaces": ["github-explore"],
+    "category": "dev-tooling",
+    "public": true
+  },
+  {
+    "repo": "garrytan/gstack",
+    "description": "Claude Code setup with 23 opinionated tools.",
+    "stars": 97000,
+    "pushedDaysAgo": 0,
+    "surfaceCount": 1,
+    "surfaces": ["github-explore"],
+    "category": "skills",
+    "public": true
+  },
+  {
+    "repo": "ruvnet/RuView",
+    "description": "WiFi signals into real-time spatial intelligence.",
+    "stars": 56400,
+    "pushedDaysAgo": 0,
+    "surfaceCount": 1,
+    "surfaces": ["github-explore"],
+    "category": "spatial-intelligence",
+    "public": true
+  }
+]

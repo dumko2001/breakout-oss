@@ -1,0 +1,22 @@
+{
+  "snapshotDate": "2026-05-14",
+  "collectorResults": [
+    {
+      "collector": "github",
+      "status": "ok"
+    }
+  ],
+  "failures": [],
+  "repos": [
+    {
+      "repo": "a/older",
+      "stars": 500,
+      "pushedDaysAgo": 1,
+      "public": true,
+      "surfaceCount": 1,
+      "surfaces": [
+        "github-search"
+      ]
+    }
+  ]
+}
